@@ -29,17 +29,6 @@ It integrates real-time audio frequency visualization, asynchronous song recogni
 
 ![System Architecture](assets/architecture.png)
 
-## Tech Stack
-
-| Component | Technology |
-|---|---|
-| Frontend | React, Vite, CSS |
-| Backend | Python |
-| Audio Capture | MediaRecorder API |
-| Audio Analysis | Web Audio API, FFT |
-| Music Recognition | ShazamIO |
-| Local Storage | Browser LocalStorage |
-| Communication | REST API |
 
 ## Workflow
 
@@ -55,7 +44,3 @@ It integrates real-time audio frequency visualization, asynchronous song recogni
 - Node.js and npm
 - Internet connection
 - Microphone access or an audio file
-
-## Acknowledgements
-
-Music recognition is powered by Shazam through ShazamIO.
