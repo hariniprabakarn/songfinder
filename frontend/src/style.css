@@ -1,0 +1,263 @@
+
+/* ==============================
+   Global Styles
+   ============================== */
+
+:root {
+    font-family: Inter, system-ui, sans-serif;
+    color: #f5f7ff;
+    background: #090b12;
+    color-scheme: dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(
+        ellipse at 50% 30%,
+        #14254b 0,
+        transparent 48%
+    );
+    min-height: 100vh;
+}
+
+main {
+    max-width: 740px;
+    margin: auto;
+    padding: 28px 24px;
+}
+
+
+/* ==============================
+   Header
+   ============================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #ffffff15;
+}
+
+header strong {
+    font-size: 23px;
+    letter-spacing: -1px;
+}
+
+
+/* ==============================
+   Buttons and Links
+   ============================== */
+
+button,
+a {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: 1px solid #ffffff22;
+    border-radius: 24px;
+    background: #ffffff09;
+    color: inherit;
+    padding: 10px 18px;
+}
+
+button:hover {
+    background: #ffffff19;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #8eb6ff;
+    outline-offset: 4px;
+}
+
+
+/* ==============================
+   Hero Section
+   ============================== */
+
+.hero {
+    text-align: center;
+    padding: 48px 0 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    letter-spacing: -1.8px;
+    margin: 0 0 14px;
+}
+
+p {
+    color: #aebbd3;
+    margin: 8px 0;
+}
+
+small {
+    color: #9caac2;
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   Microphone Button
+   ============================== */
+
+.mic {
+    width: 154px;
+    height: 154px;
+    border: 1px solid #79aaff;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(
+        145deg,
+        #4a8bff,
+        #2453d8
+    );
+    box-shadow:
+        0 0 0 12px #477eff18,
+        0 0 0 25px #477eff09,
+        0 18px 65px #2866ff55;
+    margin: 20px;
+}
+
+.mic:hover {
+    background: #427cff;
+}
+
+
+/* ==============================
+   Pulse Animation
+   ============================== */
+
+.pulse {
+    animation: pulse 1.4s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        box-shadow:
+            0 0 0 22px #477eff30,
+            0 0 0 40px #477eff12,
+            0 18px 65px #2866ff55;
+    }
+}
+
+
+/* ==============================
+   Audio Waveform
+   ============================== */
+
+.wave {
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 100%;
+}
+
+.wave i {
+    width: 3px;
+    border-radius: 4px;
+    background: #76a4ff;
+    max-height: 85px;
+}
+
+
+/* ==============================
+   Result Card
+   ============================== */
+
+article {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: 1px solid #ffffff18;
+    background: #121827;
+    border-radius: 22px;
+    padding: 18px;
+    margin: 16px 0;
+}
+
+article img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+article h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+article a {
+    display: block;
+    color: #72e5a0;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+
+/* ==============================
+   Footer
+   ============================== */
+
+footer {
+    text-align: center;
+    color: #8b99b1;
+    font-size: 12px;
+    margin: 32px 0;
+}
+
+
+/* ==============================
+   Error Messages
+   ============================== */
+
+.error {
+    color: #ff9a9a;
+}
+
+
+/* ==============================
+   Responsive Design
+   ============================== */
+
+@media (max-width: 450px) {
+    article img {
+        width: 80px;
+        height: 80px;
+    }
+
+    article h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* ==============================
+   Accessibility
+   ============================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .pulse {
+        animation: none;
+    }
+}
